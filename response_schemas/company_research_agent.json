@@ -1,0 +1,37 @@
+{
+  "agent_name": "Company Research Agent",
+  "agent_id": "699348f37b9217c149bede39",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "name": "CompanyResearchResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "company_profiles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "company_name": {"type": "string"},
+              "recent_news": {"type": "string"},
+              "pain_points": {"type": "string"},
+              "growth_signals": {"type": "string"},
+              "key_contacts": {"type": "string"},
+              "industry_trends": {"type": "string"},
+              "tech_stack": {"type": "string"},
+              "research_summary": {"type": "string"}
+            },
+            "required": ["company_name", "recent_news", "pain_points", "growth_signals", "key_contacts", "industry_trends", "tech_stack", "research_summary"],
+            "additionalProperties": false
+          }
+        },
+        "overall_analysis": {"type": "string"}
+      },
+      "required": ["company_profiles", "overall_analysis"],
+      "additionalProperties": false
+    }
+  }
+}

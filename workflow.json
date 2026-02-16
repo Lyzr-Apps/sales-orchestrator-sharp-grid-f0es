@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "ICP Criteria Input", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Sales Outreach Manager", "nodeCategory": "agent"},
+    {"id": "icp_discovery_agent", "type": "Agent", "label": "ICP Discovery Agent", "nodeCategory": "agent"},
+    {"id": "company_research_agent", "type": "Agent", "label": "Company Research Agent", "nodeCategory": "agent"},
+    {"id": "content_generation_agent", "type": "Agent", "label": "Content Generation Agent", "nodeCategory": "agent"},
+    {"id": "email_delivery_agent", "type": "Agent", "label": "Email Delivery Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Campaign Results", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "icp_discovery_agent"},
+    {"source": "manager_agent", "target": "company_research_agent"},
+    {"source": "manager_agent", "target": "content_generation_agent"},
+    {"source": "manager_agent", "target": "email_delivery_agent"},
+    {"source": "email_delivery_agent", "target": "output_node"}
+  ]
+}

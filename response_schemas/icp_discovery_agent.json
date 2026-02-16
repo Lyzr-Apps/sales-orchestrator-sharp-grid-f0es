@@ -1,0 +1,38 @@
+{
+  "agent_name": "ICP Discovery Agent",
+  "agent_id": "699348f292685d0682ac38c7",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "name": "ICPDiscoveryResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "prospects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "company_name": {"type": "string"},
+              "website": {"type": "string"},
+              "industry": {"type": "string"},
+              "company_size": {"type": "string"},
+              "location": {"type": "string"},
+              "description": {"type": "string"},
+              "icp_match_score": {"type": "number"},
+              "key_signals": {"type": "string"}
+            },
+            "required": ["company_name", "website", "industry", "company_size", "location", "description", "icp_match_score", "key_signals"],
+            "additionalProperties": false
+          }
+        },
+        "total_found": {"type": "number"},
+        "search_summary": {"type": "string"}
+      },
+      "required": ["prospects", "total_found", "search_summary"],
+      "additionalProperties": false
+    }
+  }
+}

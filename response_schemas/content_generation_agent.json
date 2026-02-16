@@ -1,0 +1,36 @@
+{
+  "agent_name": "Content Generation Agent",
+  "agent_id": "699348f3bc996e7ef07d6409",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "name": "ContentGenerationResponse",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "properties": {
+        "outreach_emails": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "company_name": {"type": "string"},
+              "recipient_name": {"type": "string"},
+              "recipient_email": {"type": "string"},
+              "recipient_role": {"type": "string"},
+              "subject_line": {"type": "string"},
+              "email_body": {"type": "string"},
+              "personalization_notes": {"type": "string"}
+            },
+            "required": ["company_name", "recipient_name", "recipient_email", "recipient_role", "subject_line", "email_body", "personalization_notes"],
+            "additionalProperties": false
+          }
+        },
+        "campaign_summary": {"type": "string"}
+      },
+      "required": ["outreach_emails", "campaign_summary"],
+      "additionalProperties": false
+    }
+  }
+}

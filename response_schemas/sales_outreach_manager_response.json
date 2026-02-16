@@ -1,0 +1,68 @@
+{
+  "agent_name": "Sales Outreach Manager",
+  "agent_id": "6993491355d3a529a5b84e11",
+  "description": "Coordinates ICP discovery, company research, and content generation sub-agents; aggregates enriched company profiles with personalized outreach drafts into a unified campaign package for review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "campaign_id": "string",
+    "campaign_status": "string",
+    "prospects": [
+      {
+        "company_name": "string",
+        "website": "string",
+        "industry": "string",
+        "company_size": "string",
+        "location": "string",
+        "icp_match_score": "number",
+        "key_signals": "string",
+        "recent_news": "string",
+        "pain_points": "string",
+        "growth_signals": "string",
+        "key_contacts": "string",
+        "industry_trends": "string",
+        "tech_stack": "string",
+        "research_summary": "string",
+        "recipient_name": "string",
+        "recipient_email": "string",
+        "recipient_role": "string",
+        "subject_line": "string",
+        "email_body": "string",
+        "personalization_notes": "string"
+      }
+    ],
+    "total_prospects": "number",
+    "campaign_summary": "string"
+  },
+  "example_response": {
+    "campaign_id": "sample string",
+    "campaign_status": "sample string",
+    "prospects": [
+      {
+        "company_name": "sample string",
+        "website": "sample string",
+        "industry": "sample string",
+        "company_size": "sample string",
+        "location": "sample string",
+        "icp_match_score": 0,
+        "key_signals": "sample string",
+        "recent_news": "sample string",
+        "pain_points": "sample string",
+        "growth_signals": "sample string",
+        "key_contacts": "sample string",
+        "industry_trends": "sample string",
+        "tech_stack": "sample string",
+        "research_summary": "sample string",
+        "recipient_name": "sample string",
+        "recipient_email": "sample string",
+        "recipient_role": "sample string",
+        "subject_line": "sample string",
+        "email_body": "sample string",
+        "personalization_notes": "sample string"
+      }
+    ],
+    "total_prospects": 0,
+    "campaign_summary": "sample string"
+  }
+}

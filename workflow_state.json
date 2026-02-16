@@ -1,0 +1,41 @@
+{
+  "agents": {
+    "sales_outreach_manager": {
+      "agent_id": "6993491355d3a529a5b84e11",
+      "name": "Sales Outreach Manager",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": ["699348f292685d0682ac38c7", "699348f37b9217c149bede39", "699348f3bc996e7ef07d6409"]
+    },
+    "icp_discovery_agent": {
+      "agent_id": "699348f292685d0682ac38c7",
+      "name": "ICP Discovery Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "company_research_agent": {
+      "agent_id": "699348f37b9217c149bede39",
+      "name": "Company Research Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "content_generation_agent": {
+      "agent_id": "699348f3bc996e7ef07d6409",
+      "name": "Content Generation Agent",
+      "type": "sub-agent",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    "email_delivery_agent": {
+      "agent_id": "6993492522c48558e5edebd0",
+      "name": "Email Delivery Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "tools": ["GMAIL_SEND_EMAIL"]
+    }
+  }
+}
